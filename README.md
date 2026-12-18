@@ -5,7 +5,18 @@
 
 **[AI Youth Challenge 연구활동 보고서 읽기](docs/report.pdf)** · 공개용 PDF 8쪽 · [시스템 개요](assets/system.svg)
 
+## 시연 영상 · 작업면의 그림자 비교
+
+https://github.com/user-attachments/assets/e22bd63c-e4cf-4787-a557-0f2c0d775de4
+
+**19초 · 무음**　오른쪽에는 로봇팔 조명 두 대를 사용한 영상을 고정했다. 왼쪽은 천장 조명에서 약 9초 후 로봇팔 조명 한 대로 바뀐다. 손과 인두 끝 주변의 그림자를 비교할 수 있다.
+
+<details>
+<summary>시제품 사진 보기</summary>
+
 <p align="center"><img src="assets/prototype.jpg" width="680" alt="두 대의 로봇팔과 LED를 마주 배치한 작업대"><br><em>두 대의 로봇팔과 LED를 마주 배치한 작업대</em></p>
+
+</details>
 
 ## 빛을 어디로 보낼 것인가
 

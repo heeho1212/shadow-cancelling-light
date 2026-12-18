@@ -39,4 +39,4 @@ flowchart LR
 
 아이디어를 제안하고 시스템과 하드웨어를 설계했다. MuJoCo에서 목표점까지의 거리와 도달 여부를 보상에 반영하는 강화학습 실험을 진행하고 실제 장치 적용 가능성을 검토했다. 최종 시제품은 팀이 선정한 손목 추적 방식을 사용했다. 부스 발표도 맡았다.
 
-[실험 기록과 재현에 필요한 자료](docs/experiments.md)
+[실험 기록과 재현에 필요한 자료](docs/experiments.md) · [KBS 뉴스 현장 취재와 인터뷰 · 2025.08.23](https://www.youtube.com/watch?v=-UKwxtjY-N0)

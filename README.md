@@ -6,6 +6,7 @@
 **[AI Youth Challenge 연구활동 보고서 읽기](docs/report.pdf)** · 공개용 PDF 8쪽 · [시스템 개요](assets/system.svg)
 
 ## 시연 영상 · 작업면의 그림자 비교
+https://youtu.be/Uryxxo90sUk
 
 https://github.com/user-attachments/assets/e22bd63c-e4cf-4787-a557-0f2c0d775de4
 
